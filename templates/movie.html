@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Detalle — CineScope</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/css/style.css"/>
+</head>
+<body>
+
+  <nav class="navbar">
+    <span class="logo">CINE<span>SCOPE</span></span>
+    <div class="nav-links">
+      <a href="/">← Volver</a>
+    </div>
+  </nav>
+
+  <div class="detail-wrapper" id="movieDetail">
+    <div class="loading-spinner">Cargando...</div>
+  </div>
+
+  <script>
+    const movieId = {{ movie_id }};
+  </script>
+  <script src="/static/js/detail.js"></script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CineScope</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <span class="logo">CINE<span>SCOPE</span></span>
+    <div class="nav-links">
+      <a href="/" class="active">Inicio</a>
+      <a href="#favorites-section">Favoritos</a>
+    </div>
+  </nav>
+
+  <!-- Hero / Búsqueda -->
+  <header class="hero">
+    <div class="hero-content">
+      <h1>Descubre tu<br><em>próxima película</em></h1>
+      <div class="search-bar">
+        <input type="text" id="searchInput" placeholder="Buscar película..." autocomplete="off"/>
+        <button id="searchBtn">Buscar</button>
+      </div>
+    </div>
+    <div class="hero-bg"></div>
+  </header>
+
+  <!-- Resultados de búsqueda -->
+  <section class="section" id="results-section" style="display:none">
+    <h2 class="section-title">Resultados</h2>
+    <div class="movies-grid" id="searchResults"></div>
+  </section>
+
+  <!-- Tendencias -->
+  <section class="section" id="trending-section">
+    <h2 class="section-title">Tendencias esta semana</h2>
+    <div class="movies-grid" id="trendingGrid"></div>
+  </section>
+
+  <!-- Favoritos -->
+  <section class="section" id="favorites-section">
+    <h2 class="section-title">Mis Favoritos</h2>
+    <div class="movies-grid" id="favoritesGrid">
+      <p class="empty-msg">Aún no tienes favoritos. ¡Agrega algunas películas!</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>Hecho con Python + Flask · Datos de <a href="https://www.themoviedb.org" target="_blank">TMDB</a></p>
+  </footer>
+
+  <script src="/static/js/main.js"></script>
+</body>
+</html>
